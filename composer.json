@@ -1,0 +1,47 @@
+{
+    "name": "crootcz/axis",
+    "version": "1.0.0",
+    "description": "Minimalistický PHP 8.3 API skeleton s filesystem routerem bez závislostí",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["api", "skeleton", "router", "filesystem-routing", "php8"],
+    "require": {
+        "php": "^8.3"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.0",
+        "phpstan/phpstan": "^1.10 || ^2.0",
+        "phpunit/phpunit": "^11.0",
+        "rector/rector": "^1.0 || ^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Axis\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Axis\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-create-project-cmd": "@php skeleton/setup.php",
+        "test": "vendor/bin/phpunit",
+        "test:coverage": "vendor/bin/phpunit --coverage-html coverage",
+        "stan": "vendor/bin/phpstan analyse",
+        "rector": "vendor/bin/rector process --dry-run",
+        "rector:fix": "vendor/bin/rector process",
+        "cs": "vendor/bin/php-cs-fixer fix --dry-run --diff",
+        "cs:fix": "vendor/bin/php-cs-fixer fix",
+        "migrate": "@php bin/migrate.php",
+        "migrate:fresh": "@php bin/migrate.php --fresh",
+        "check": [
+            "@stan",
+            "@cs",
+            "@test"
+        ]
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

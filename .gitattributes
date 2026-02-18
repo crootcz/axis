@@ -1,0 +1,16 @@
+# Line endings
+* text=auto eol=lf
+
+# Soubory vyloučené z composer require (git archive)
+# Uživatel create-project dostane vše (git clone), require dostane jen framework
+skeleton/          export-ignore
+tests/             export-ignore
+src/Api/           export-ignore
+public/            export-ignore
+config/app.php     export-ignore
+config/secret.php  export-ignore
+phpunit.xml.dist   export-ignore
+phpstan.neon       export-ignore
+rector.php         export-ignore
+.gitignore         export-ignore
+CHANGELOG.md       export-ignore

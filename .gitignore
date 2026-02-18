@@ -1,0 +1,13 @@
+/vendor/
+/config/app.php
+/config/secret.php
+/.env
+/.env.*
+/.idea/
+/.vscode/
+/coverage/
+*.cache
+.php-cs-fixer.cache
+.phpunit.result.cache
+/phpunit.xml
+/.claude/
